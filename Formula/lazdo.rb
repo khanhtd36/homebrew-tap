@@ -1,28 +1,28 @@
 class Lazdo < Formula
   desc "Lazy Azure DevOps: pull requests, repos and pipelines in your terminal"
   homepage "https://github.com/khanhtd36/lazdo"
-  version "0.2.46"
+  version "0.2.47"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/khanhtd36/lazdo/releases/download/v0.2.46/lazdo_0.2.46_darwin_arm64.tar.gz"
-      sha256 "5d090a2dbd718101d82e5bf290ae804dfa4e767bb2edaa66a59b918771112c61"
+      url "https://github.com/khanhtd36/lazdo/releases/download/v0.2.47/lazdo_0.2.47_darwin_arm64.tar.gz"
+      sha256 "1356dcb425f3c1a54fe4fed97913741c382ed3937b9d9676315b1da13ca60f96"
     end
     on_intel do
-      url "https://github.com/khanhtd36/lazdo/releases/download/v0.2.46/lazdo_0.2.46_darwin_x86_64.tar.gz"
-      sha256 "10d212b7cb18e555e60c28874a6f0a817b0f9506cd1cabb96312f96de2c0cba0"
+      url "https://github.com/khanhtd36/lazdo/releases/download/v0.2.47/lazdo_0.2.47_darwin_x86_64.tar.gz"
+      sha256 "c5a58ed084f35349ea6ec92387c9247443b8f91355d8d77892b65de66a2b1079"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/khanhtd36/lazdo/releases/download/v0.2.46/lazdo_0.2.46_linux_arm64.tar.gz"
-      sha256 "9bc3fe8ea88dba1559cf7b125cfb732ef16bd5ee584800808f1a72a1feebc501"
+      url "https://github.com/khanhtd36/lazdo/releases/download/v0.2.47/lazdo_0.2.47_linux_arm64.tar.gz"
+      sha256 "92bcbeb6f7858a314023140f2c5a17df90a6daf8958d656c35489401152f1246"
     end
     on_intel do
-      url "https://github.com/khanhtd36/lazdo/releases/download/v0.2.46/lazdo_0.2.46_linux_x86_64.tar.gz"
-      sha256 "167160be5ed70b7c22807031a7dca0d996471885852d6f96b3b40fc038a50376"
+      url "https://github.com/khanhtd36/lazdo/releases/download/v0.2.47/lazdo_0.2.47_linux_x86_64.tar.gz"
+      sha256 "37322289314e6dace4e5ce1d7314f80694c4a0eac8bd27b21dac335ca63741bd"
     end
   end
 
